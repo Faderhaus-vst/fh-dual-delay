@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#2fd0c0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Dual Delay: Echos links (oben) und rechts (unten) in eigenem Abstand -->
+    <path d="M60 128 H196" stroke-opacity="0.3"/>
+    <path d="M72 64 V128"/>
+    <path d="M128 80 V128" stroke-opacity="0.7"/>
+    <path d="M184 96 V128" stroke-opacity="0.45"/>
+    <path d="M72 128 V192"/>
+    <path d="M150 128 V172" stroke-opacity="0.7"/>
+  </g>
+</svg>
