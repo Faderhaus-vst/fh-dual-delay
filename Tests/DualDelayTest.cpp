@@ -172,7 +172,7 @@ int main()
     }
 
     // Pegel mit Standardwerten wie FH Inspect: 1 s Stille, dann 1 kHz in 6-dB-Stufen je 0,5 s bis -18 dBFS,
-    // gemessen im letzten Viertel der -18-dB-Stufe. kHs Dual Delay: -0,1 dB; PB 1.0.0 lag bei +5,2 dB.
+    // gemessen im letzten Viertel der -18-dB-Stufe. Referenz Dual Delay: -0,1 dB; PB 1.0.0 lag bei +5,2 dB.
     {
         DualDelayDsp dsp;
         dsp.prepare (sr, 512, 2);
